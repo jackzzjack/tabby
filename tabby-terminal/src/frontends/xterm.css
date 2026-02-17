@@ -5,6 +5,34 @@
     src: url(../fonts/SourceCodePro.ttf) format("truetype");
 }
 
+@font-face {
+    font-family: "MesloLGS NF";
+    src: url(../fonts/MesloLGS_NF_Regular.ttf) format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "MesloLGS NF";
+    src: url(../fonts/MesloLGS_NF_Bold.ttf) format("truetype");
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "MesloLGS NF";
+    src: url(../fonts/MesloLGS_NF_Italic.ttf) format("truetype");
+    font-weight: normal;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "MesloLGS NF";
+    src: url(../fonts/MesloLGS_NF_BoldItalic.ttf) format("truetype");
+    font-weight: bold;
+    font-style: italic;
+}
+
 .xterm-viewport::-webkit-scrollbar {
     background: rgba(0, 0, 0, .125);
 }

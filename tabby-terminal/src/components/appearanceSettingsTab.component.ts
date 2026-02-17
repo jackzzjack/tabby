@@ -20,6 +20,7 @@ export class AppearanceSettingsTabComponent {
 
     async ngOnInit () {
         this.fonts = await this.platform.listFonts()
+        this.fonts.unshift('MesloLGS NF')
     }
 
     fontAutocomplete = (text$: Observable<string>) => {
